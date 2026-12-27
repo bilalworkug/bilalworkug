@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Bilal — Full-Stack Developer and Founder of Bilal Web">
+  <defs>
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="55%" stop-color="#0d1323"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <radialGradient id="glow-blue" cx="18%" cy="22%" r="55%">
+      <stop offset="0%" stop-color="#2563eb" stop-opacity="0.34"/>
+      <stop offset="60%" stop-color="#2563eb" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#2563eb" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-cyan" cx="84%" cy="80%" r="48%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22"/>
+      <stop offset="60%" stop-color="#38bdf8" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent-line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2563eb" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#2563eb" stop-opacity="0.95"/>
+      <stop offset="65%" stop-color="#38bdf8" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="title-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#cbd5e1"/>
+    </linearGradient>
+    <pattern id="dot-grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#94a3b8" fill-opacity="0.14"/>
+    </pattern>
+    <clipPath id="card-clip">
+      <rect x="0" y="0" width="1200" height="320" rx="20" ry="20"/>
+    </clipPath>
+    <linearGradient id="code-bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#111827" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#0b1220" stop-opacity="0.92"/>
+    </linearGradient>
+  </defs>
+
+  <g clip-path="url(#card-clip)">
+    <!-- Base background & ambient lighting -->
+    <rect width="1200" height="320" fill="url(#bg-grad)"/>
+    <rect width="1200" height="320" fill="url(#dot-grid)"/>
+    <rect width="1200" height="320" fill="url(#glow-blue)"/>
+    <rect width="1200" height="320" fill="url(#glow-cyan)"/>
+
+    <!-- Subtle top & bottom accent lines -->
+    <rect x="0" y="0" width="1200" height="2" fill="url(#accent-line)"/>
+    <rect x="0" y="318" width="1200" height="2" fill="url(#accent-line)" opacity="0.55"/>
+
+    <!-- Subtle decorative geometric rings -->
+    <circle cx="1095" cy="-10" r="170" fill="none" stroke="#38bdf8" stroke-opacity="0.08" stroke-width="1"/>
+    <circle cx="1095" cy="-10" r="225" fill="none" stroke="#2563eb" stroke-opacity="0.07" stroke-width="1"/>
+
+    <!-- Left Content -->
+    <!-- Status pill -->
+    <g transform="translate(64, 52)">
+      <rect width="238" height="30" rx="15" fill="#1e293b" fill-opacity="0.72" stroke="#334155" stroke-width="1"/>
+      <circle cx="18" cy="15" r="4.5" fill="#22c55e">
+        <animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="18" cy="15" r="8" fill="#22c55e" fill-opacity="0.18">
+        <animate attributeName="r" values="5;10;5" dur="2.4s" repeatCount="indefinite"/>
+        <animate attributeName="fill-opacity" values="0.3;0;0.3" dur="2.4s" repeatCount="indefinite"/>
+      </circle>
+      <text x="33" y="19.5" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" letter-spacing="0.2">Open to build · Kampala, Uganda</text>
+    </g>
+
+    <!-- Main heading -->
+    <text x="64" y="152" fill="url(#title-grad)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="62" font-weight="800" letter-spacing="-1.6">Hi, I'm Bilal<tspan fill="#38bdf8">.</tspan></text>
+
+    <!-- Role subtitle -->
+    <text x="64" y="194" fill="#93c5fd" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="600" letter-spacing="-0.2">Full-Stack Developer  ·  Founder of Bilal Web</text>
+
+    <!-- Tagline -->
+    <text x="64" y="232" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="400">I design and ship fast web apps, business systems &amp; mobile tools</text>
+    <text x="64" y="255" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="400">that turn ideas into reliable software.</text>
+
+    <!-- Subtle bottom handle -->
+    <text x="64" y="290" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">@bilalworkug  ·  bilalweb.online</text>
+
+    <!-- Right Code Card -->
+    <g transform="translate(764, 48)">
+      <!-- Card shadow glow -->
+      <rect x="-2" y="2" width="376" height="226" rx="14" fill="#2563eb" fill-opacity="0.09"/>
+      <!-- Card body -->
+      <rect width="372" height="224" rx="13" fill="url(#code-bg)" stroke="#334155" stroke-opacity="0.75" stroke-width="1"/>
+      <!-- Window bar -->
+      <line x1="0" y1="36" x2="372" y2="36" stroke="#1e293b" stroke-width="1"/>
+      <circle cx="20" cy="18" r="4.5" fill="#ef4444" fill-opacity="0.85"/>
+      <circle cx="36" cy="18" r="4.5" fill="#f59e0b" fill-opacity="0.85"/>
+      <circle cx="52" cy="18" r="4.5" fill="#22c55e" fill-opacity="0.85"/>
+      <text x="186" y="22" text-anchor="middle" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">bilal.config.ts</text>
+
+      <!-- Code content -->
+      <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14">
+        <text x="24" y="69"><tspan fill="#c084fc">export const</tspan> <tspan fill="#38bdf8">developer</tspan> <tspan fill="#94a3b8">=</tspan> <tspan fill="#cbd5e1">{</tspan></text>
+        <text x="42" y="96"><tspan fill="#93c5fd">name</tspan><tspan fill="#64748b">:</tspan> <tspan fill="#86efac">"Bilal"</tspan><tspan fill="#64748b">,</tspan></text>
+        <text x="42" y="121"><tspan fill="#93c5fd">studio</tspan><tspan fill="#64748b">:</tspan> <tspan fill="#86efac">"Bilal Web"</tspan><tspan fill="#64748b">,</tspan></text>
+        <text x="42" y="146"><tspan fill="#93c5fd">focus</tspan><tspan fill="#64748b">:</tspan> <tspan fill="#cbd5e1">[</tspan><tspan fill="#86efac">"Web"</tspan><tspan fill="#64748b">,</tspan> <tspan fill="#86efac">"SaaS"</tspan><tspan fill="#64748b">,</tspan> <tspan fill="#86efac">"Mobile"</tspan><tspan fill="#cbd5e1">]</tspan><tspan fill="#64748b">,</tspan></text>
+        <text x="42" y="171"><tspan fill="#93c5fd">site</tspan><tspan fill="#64748b">:</tspan> <tspan fill="#fde68a">"bilalweb.online"</tspan><tspan fill="#64748b">,</tspan></text>
+        <text x="24" y="198"><tspan fill="#cbd5e1">}</tspan><tspan fill="#64748b">;</tspan></text>
+      </g>
+    </g>
+  </g>
+
+  <!-- Crisp outer border -->
+  <rect x="0.5" y="0.5" width="1199" height="319" rx="20" ry="20" fill="none" stroke="#1e293b" stroke-width="1"/>
+</svg>
