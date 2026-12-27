@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="1200" height="220" role="img" aria-label="Core Engineering Capabilities">
+  <defs>
+    <linearGradient id="c-card-d" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#0b1220"/>
+    </linearGradient>
+    <linearGradient id="c-bar-1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <linearGradient id="c-bar-2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0ea5e9"/>
+      <stop offset="100%" stop-color="#22d3ee"/>
+    </linearGradient>
+    <linearGradient id="c-bar-3" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366f1"/>
+      <stop offset="100%" stop-color="#a78bfa"/>
+    </linearGradient>
+    <linearGradient id="c-bar-4" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Card 1: Full-Stack Web -->
+  <g transform="translate(0, 8)">
+    <rect width="285" height="204" rx="16" fill="url(#c-card-d)" stroke="#1e293b" stroke-width="1"/>
+    <rect x="20" y="0" width="64" height="3" rx="1.5" fill="url(#c-bar-1)"/>
+    <rect x="22" y="24" width="40" height="40" rx="10" fill="#172554" stroke="#1d4ed8" stroke-width="1"/>
+    <path d="M37 38.5 L31.5 44 L37 49.5 M47 38.5 L52.5 44 L47 49.5 M44 36.5 L40 51.5" fill="none" stroke="#60a5fa" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="22" y="92" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="700">Full-Stack Web</text>
+    <text x="22" y="118" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13">Fast, mobile-first websites,</text>
+    <text x="22" y="137" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13">landing pages &amp; SEO platforms</text>
+    <text x="22" y="176" fill="#60a5fa" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">TS · React · Astro · Tailwind</text>
+  </g>
+
+  <!-- Card 2: SaaS & Business Systems -->
+  <g transform="translate(305, 8)">
+    <rect width="285" height="204" rx="16" fill="url(#c-card-d)" stroke="#1e293b" stroke-width="1"/>
+    <rect x="20" y="0" width="64" height="3" rx="1.5" fill="url(#c-bar-2)"/>
+    <rect x="22" y="24" width="40" height="40" rx="10" fill="#082f49" stroke="#0284c7" stroke-width="1"/>
+    <rect x="33" y="34" width="8" height="8" rx="1.5" fill="none" stroke="#38bdf8" stroke-width="2"/>
+    <rect x="43" y="34" width="8" height="11" rx="1.5" fill="none" stroke="#38bdf8" stroke-width="2"/>
+    <rect x="33" y="45" width="8" height="9" rx="1.5" fill="none" stroke="#38bdf8" stroke-width="2"/>
+    <rect x="43" y="48" width="8" height="6" rx="1.5" fill="none" stroke="#38bdf8" stroke-width="2"/>
+    <text x="22" y="92" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="700">SaaS &amp; Business Apps</text>
+    <text x="22" y="118" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13">ERP, CRM, WMS, POS, barcode</text>
+    <text x="22" y="137" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13">workflows &amp; real-time dashboards</text>
+    <text x="22" y="176" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">Supabase · Postgres · REST</text>
+  </g>
+
+  <!-- Card 3: Mobile & Utilities -->
+  <g transform="translate(610, 8)">
+    <rect width="285" height="204" rx="16" fill="url(#c-card-d)" stroke="#1e293b" stroke-width="1"/>
+    <rect x="20" y="0" width="64" height="3" rx="1.5" fill="url(#c-bar-3)"/>
+    <rect x="22" y="24" width="40" height="40" rx="10" fill="#1e1b4b" stroke="#4f46e5" stroke-width="1"/>
+    <rect x="35" y="33" width="14" height="22" rx="2.5" fill="none" stroke="#a5b4fc" stroke-width="2"/>
+    <line x1="40" y1="51" x2="44" y2="51" stroke="#a5b4fc" stroke-width="2" stroke-linecap="round"/>
+    <text x="22" y="92" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="700">Mobile &amp; Utility Apps</text>
+    <text x="22" y="118" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13">Focused Android apps, tracking</text>
+    <text x="22" y="137" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13">tools &amp; responsive mobile UX</text>
+    <text x="22" y="176" fill="#a5b4fc" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">Kotlin · Android · Firebase</text>
+  </g>
+
+  <!-- Card 4: AI & Security -->
+  <g transform="translate(915, 8)">
+    <rect width="285" height="204" rx="16" fill="url(#c-card-d)" stroke="#1e293b" stroke-width="1"/>
+    <rect x="20" y="0" width="64" height="3" rx="1.5" fill="url(#c-bar-4)"/>
+    <rect x="22" y="24" width="40" height="40" rx="10" fill="#052e16" stroke="#16a34a" stroke-width="1"/>
+    <path d="M42 33 L51 36.5 V43.5 C51 49 46.8 52.5 42 54.5 C37.2 52.5 33 49 33 43.5 V36.5 Z" fill="none" stroke="#4ade80" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M38.5 44 L41 46.5 L46 41" fill="none" stroke="#4ade80" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="22" y="92" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="700">AI &amp; App Security</text>
+    <text x="22" y="118" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13">AI-assisted workflows, automation</text>
+    <text x="22" y="137" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13">&amp; hands-on security exploration</text>
+    <text x="22" y="176" fill="#4ade80" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">Python · Go · Docker · CI/CD</text>
+  </g>
+</svg>
